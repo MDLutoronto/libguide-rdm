@@ -17,8 +17,6 @@
 	<li>Ensure everyone in your research group understands what is happening with the data</li>
 </ul>
 
-<p>&nbsp;</p>
-
 <div class="accordion-container">
 <div class="accordion" id="creating-a-dmp">
     <div class="accordion-heading">
@@ -78,8 +76,6 @@
 </div>
 </div>
 
-<p>&nbsp;</p>
-
 <hr class="hr-custom hr-pt-20" />
 <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
 
@@ -131,5 +127,3 @@
 	<li><a href="https://ukdataservice.ac.uk//app/uploads/costingtool.pdf" rel="noopener" target="_blank">Data management costing tool and checklist</a> (UK Data Service)</li>
 	<li><a href="https://www.dcc.ac.uk/guidance/how-guides/develop-data-plan" rel="noopener" target="_blank">How to Develop a Data Management and Sharing Plan</a> (Digital Curation Centre)</li>
 </ul>
-
-<p>&nbsp;</p>

@@ -5,7 +5,7 @@
 </head>
 <body>
     <h2><b>Data Sharing</b></h2>
-    <p>Data sharing means making your research data available to others. There are many ways to share data, each with their own benefits and considerations. Some examples include sharing data over email, through secure transfer services (like <a href="https://usc.utoronto.ca/service/utsend/" rel="noopener" target="_blank">UTsend</a>), through a project website, or by making your data available through a data repository.</p>
+    <p>Data sharing means making your research data available to others. There are many ways to share data, each with their own benefits and considerations. Some examples include sharing data over email, through secure transfer services (like <a href="https://send.utoronto.ca/" rel="noopener" target="_blank">UTsend</a> (UTORid required)), through a project website, or by making your data available through a data repository.</p>
     <p>There are many reasons you may choose to share data, including:</p>
     <ul>
         <li>Fulfilling funder or publisher requirements related to data sharing</li>

@@ -19,7 +19,7 @@
     <p>Creating and updating data documentation throughout a project will help you keep track of what actions have been done to your data. This can be useful for tracking progress, confirming results, and identifying and correcting errors. Good documentation also supports collaboration by standardizing how research group members are expected to work with the data.</p>
     <p>Data documentation is also an important component of data sharing and re-use. For more information, go to <a href="https://guides.library.utoronto.ca/rdm/prepare-for-deposit" rel="noopener" target="_blank">Prepare for deposit.</a></p>
 
-    <h4><b>Common examples of data documentation</b></h4>
+    <h4 id="common-examples-of-data-documentation"><b>Common examples of data documentation</b> <a class="heading-anchor" href="#common-examples-of-data-documentation" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><strong>README file:</strong> a plain text file that provides information about the content and organization of the files it accompanies. A README may include information about data processes, including actions done to specific files. Your project may include multiple README files, including a README for every data file or group of data files.</li> 
         <li><strong>Codebook:</strong> documentation that defines and provides detailed information about dataset variables, including definitions, values, ranges, units of measurements, etc.</li>
@@ -30,8 +30,8 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Resources</b></h3>
-    <h4><b>Library resources</b></h4>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
+    <h4 id="library-resources"><b>Library resources</b> <a class="heading-anchor" href="#library-resources" aria-label="Link to this section">#</a></h4>
         <div class="download-item">
         <h5><u>Template Guide:</u> Data Deposit README</h5>
         <p class="download-description">This guide includes prompting questions and guidance to help you develop a data deposit README.</p>
@@ -44,14 +44,14 @@
         <p class="last-updated">Last updated: 2026-01-07</p>
         </div>
     
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li>Understanding what information to include in data documentation</li>
         <li>Guidance on developing good data documentation</li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://zenodo.org/record/4058972" rel="noopener" target="_blank">Quick Guide - Creating a README for your Dataset</a> (UBC)</li>
         <li><a href="https://data.research.cornell.edu/content/readme" rel="noopener" target="_blank">Guide to writing “readme” style metadata</a> (Cornell University)</li>

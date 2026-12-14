@@ -6,10 +6,10 @@
     <h2><b>Prepare for Deposit</b></h2>
     <p>Data deposit is the process of transferring custodianship of research data to a third-party, such as a research data repository. Data deposit is not the same as data sharing. You may choose to deposit your data in a repository that enables you to share your data openly, in a repository that allows restricted access, in a closed archive, or with a designated custodian to preserve long-term access.</p>
 
-    <h4><b>Data packages</b></h4>
+    <h4 id="data-packages"><b>Data packages</b> <a class="heading-anchor" href="#data-packages" aria-label="Link to this section">#</a></h4>
     <p>A data package is a collection of data files and documentation created to intentionally ensure your data remains accessible. Your data package will differ from your working data, typically containing only essential files. It may also involve renaming and reorganization of files and creating new documentation. The goal is to create a data package that someone other than you or your research group could understand.</p> 
 
-    <h4><b>Prepare your data</b></h4>
+    <h4 id="prepare-your-data"><b>Prepare your data</b> <a class="heading-anchor" href="#prepare-your-data" aria-label="Link to this section">#</a></h4>
     <p>Creating your data package may include doing certain actions to ensure your data can be properly understood, interpreted, and reused. These actions may include:</p>
                 <ul>
                     <li>Checking for missing files and data documentation</li>
@@ -24,8 +24,8 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Resources</b></h3>
-    <h4><b>Library resources</b></h4>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
+    <h4 id="library-resources"><b>Library resources</b> <a class="heading-anchor" href="#library-resources" aria-label="Link to this section">#</a></h4>
 
         <div class="download-item">
         <h5><u>Template Guide:</u> Data Deposit README</h5>
@@ -51,14 +51,14 @@
         <p class="last-updated">Last updated: 2024-11-13</p>
     </div>
 
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li><a href="https://library.utoronto.ca/use/service/data-deposit-navigate-publisher-requirements"  rel="noopener" target="_blank">Understanding how to create a data package</a></li>
         <li><a href="https://library.utoronto.ca/use/service/u-t-dataverse-data-curation-review" rel="noopener" target="_blank">Understanding and navigating data curation</a></li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://zenodo.org/record/4000995" rel="noopener" target="_blank">Brief Guide to FRDR</a> (Digital Research Alliance of Canada)</li>
         <li><a href="https://zenodo.org/record/4001009" rel="noopener" target="_blank">FRDR Primer</a> (Digital Research Alliance of Canada)</li>

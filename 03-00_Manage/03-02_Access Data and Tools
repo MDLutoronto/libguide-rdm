@@ -7,12 +7,12 @@
 <p>When conceptualizing your project, consider how existing data sources can be used in your research, how you are going to process and analyze your data, and which tools and software may be most approporiate for your project.</p>
 <br>
     <div class="accordion-container">
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-1">
-                <span>Find data sources</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-1">
+        <div class="accordion" id="find-data-sources">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="find-data-sources-q">Find data sources</span> <a class="heading-anchor" href="#find-data-sources" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="find-data-sources-a" aria-labelledby="find-data-sources-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="find-data-sources-a">
                 <p>Your research data includes anything that is collected, observed, or created for the purpose of analysis to produce original research results (as well as any accompanying documentation, code, scripts, etc.). This may include data that you create yourself as well as data created by others (e.g., census data, data created by other researchers).</p>
                 <p>Some places you can search for secondary or third-party data include:</p>
                 <ul>
@@ -30,12 +30,12 @@
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-2">
-                <span>Process and analyze data</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-2">
+        <div class="accordion" id="process-and-analyze-data">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="process-and-analyze-data-q">Process and analyze data</span> <a class="heading-anchor" href="#process-and-analyze-data" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="process-and-analyze-data-a" aria-labelledby="process-and-analyze-data-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="process-and-analyze-data-a">
                 <p>The Map and Data Library, UTM, and UTSC provide workshops, software tutorials, and resource guides to support data processing and analysis. Topics include:</p>
                 <ul>
                     <li><a href="https://library.utoronto.ca/use/service/data-cleaning-analysis-and-visualization" rel="noopener" target="_blank">Data cleaning, analysis, and visualization</a></li>
@@ -50,12 +50,12 @@
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-3">
-                <span>Find tools and software</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-3">
+        <div class="accordion" id="find-tools-and-software">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="find-tools-and-software-q">Find tools and software</span> <a class="heading-anchor" href="#find-tools-and-software" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="find-tools-and-software-a" aria-labelledby="find-tools-and-software-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="find-tools-and-software-a">
                 <p>The library provides access to a variety of tools and software that support data collection, processing, and analysis. For more information, visit:</p>
                 <ul>
                     <li><a href="https://library.utoronto.ca/use/service/licensed-software-office" rel="noopener" target="_blank">Licensed Software</a></li>
@@ -67,15 +67,15 @@
 
     <hr class="hr-custom hr-pt-20" />
     
-    <h3><b>Resources</b></h3>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
 
-    <h4><b>Library resources</b></h4>
+    <h4 id="library-resources"><b>Library resources</b> <a class="heading-anchor" href="#library-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://mdl.library.utoronto.ca/" rel="noopener" target="_blank">Map and Data Library</a></li>
         <li><a href="https://libcal.library.utoronto.ca/" rel="noopener" target="_blank">University of Toronto Library Workshops</a></li>
     </ul>
     
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li>Finding appropriate data sources</li>

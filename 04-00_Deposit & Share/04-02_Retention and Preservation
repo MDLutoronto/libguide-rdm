@@ -20,16 +20,16 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Resources</b></h3>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
     
-    <h4><b>Library resources</b></h4>
+    <h4 id="library-resources"><b>Library resources</b> <a class="heading-anchor" href="#library-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://borealisdata.ca/dataverse/toronto" rel="noopener" target="_blank">U of T Dataverse in Borealis</a>, the institutional data respository</li>
         <li><a href="https://library.utoronto.ca/use/service/digital-preservation-and-recovery-services" rel="noopener" target="_blank">Digital preservation services</a></li>
 
     </ul>
 
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
      
@@ -37,7 +37,7 @@
         <li>Digital preservation and workflows</li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://www.dcc.ac.uk/guidance/how-guides/five-steps-decide-what-data-keep" rel="noopener" target="_blank">Five steps to decide what data to keep: a checklist for appraising research data</a> (Digital Curation Centre)</li>
         <li><a href="https://rdmkit.elixir-europe.org/preserving" rel="noopener" target="_blank">RDM Kit - Preserving</a> (Elixir)</li>

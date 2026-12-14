@@ -11,9 +11,13 @@
 
 <br>
 <div class="accordion-container">
-<div class="accordion"><button aria-controls="content-1" aria-expanded="false" class="accordion-header"><span>Research group procedures</span> <span class="accordion-icon"></span></button>
+<div class="accordion" id="research-group-procedures">
+    <div class="accordion-heading">
+        <span class="accordion-title"><span id="research-group-procedures-q">Research group procedures</span> <a class="heading-anchor" href="#research-group-procedures" aria-label="Link to this section">#</a></span>
+        <button class="accordion-header" type="button" aria-expanded="false" aria-controls="research-group-procedures-a" aria-labelledby="research-group-procedures-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+    </div>
 
-<div class="accordion-content" id="content-1">
+<div class="accordion-content" id="research-group-procedures-a">
 <p>Research group procedures (also known as lab procedures, standard operating procedures, etc.) provide information and set expectations for working in collaborative environments. They are highly contextual and will vary from group to group, but may include information about:</p>
 
 <ul>
@@ -29,9 +33,13 @@
 </div>
 </div>
 
-<div class="accordion"><button aria-controls="content-2" aria-expanded="false" class="accordion-header"><span>Onboarding and offboarding procedures</span> <span class="accordion-icon"></span></button>
+<div class="accordion" id="onboarding-and-offboarding-procedures">
+    <div class="accordion-heading">
+        <span class="accordion-title"><span id="onboarding-and-offboarding-procedures-q">Onboarding and offboarding procedures</span> <a class="heading-anchor" href="#onboarding-and-offboarding-procedures" aria-label="Link to this section">#</a></span>
+        <button class="accordion-header" type="button" aria-expanded="false" aria-controls="onboarding-and-offboarding-procedures-a" aria-labelledby="onboarding-and-offboarding-procedures-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+    </div>
 
-<div class="accordion-content" id="content-2">
+<div class="accordion-content" id="onboarding-and-offboarding-procedures-a">
 <p>Onboarding and offboarding procedures should be established and documented for all research groups and collaborative projects. These procedures should include actions related to research data in order to standardize knowledge transfer and ensure all members of a research group have access to the appropriate information, systems, and files. This can reduce the risk of data being lost or mishandled and help ensure you and your team are following all required security standards.</p>
 
 <p><strong>Onboarding procedures for research data may include things like:</strong></p>
@@ -58,9 +66,9 @@
 </div>
 
 <hr class="hr-custom hr-pt-20" />
-<h3><b>Resources</b></h3>
+<h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
 
-<h4><b>Library services</b></h4>
+<h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
 
 <p>The library provides support for:</p>
 
@@ -68,7 +76,7 @@
 	<li>Understanding what information about research data to include in research group procedures and onboarding/offboarding procedures</li>
 </ul>
 
-<h4><b>External resources</b></h4>
+<h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
 
 <ul>
 	<li><a href="https://research.columbia.edu/managing-research-group" rel="noopener" target="_blank">Examples of Laboratory and Notebook Standard Operating Procedures</a> (Columbia)</li>

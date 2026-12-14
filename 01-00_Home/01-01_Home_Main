@@ -31,7 +31,7 @@
 
 <hr>
 
-<h3><b>Other RDM supports across U of T</b></h3>
+<h3 id="other-rdm-supports-across-u-of-t"><b>Other RDM supports across U of T</b> <a class="heading-anchor" href="#other-rdm-supports-across-u-of-t" aria-label="Link to this section">#</a></h3>
 
 <p>Additional support are available outside of the library to support research data management and your project.</p></p>
 
@@ -41,7 +41,7 @@
 <p class="resource-description">The Digital Research Infrastructure (DRI) Portal from the Centre for Research and Innovation Support (CRIS) provides access to resources related to data management planning, research data storage, and sharing.</p>
 <a class="tertiary-button" href="https://cris.utoronto.ca/dri_portal/home/" target="_blank">Visit the DRI Portal </a></div>
 
-<h3><b>Popular resources</b></h3>
+<h3 id="popular-resources"><b>Popular resources</b> <a class="heading-anchor" href="#popular-resources" aria-label="Link to this section">#</a></h3>
 
 <ul>
 	<li><a href="https://research.utoronto.ca/ethics-human-research/ethics-human-research" rel="noopener" target="_blank">Ethics in human research</a></li> 

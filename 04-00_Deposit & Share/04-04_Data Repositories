@@ -17,97 +17,97 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Selecting a data repository</b></h3>
+    <h3 id="selecting-a-data-repository"><b>Selecting a data repository</b> <a class="heading-anchor" href="#selecting-a-data-repository" aria-label="Link to this section">#</a></h3>
     <p>Different data repositories offer different services and functions. Some things to consider before selecting a repository include:</p>
     <br>
 
     <div class="accordion-container">
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-1">
-                <span>Funder or journal requirements</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-1">
+        <div class="accordion" id="funder-or-journal-requirements">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="funder-or-journal-requirements-q">Funder or journal requirements</span> <a class="heading-anchor" href="#funder-or-journal-requirements" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="funder-or-journal-requirements-a" aria-labelledby="funder-or-journal-requirements-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="funder-or-journal-requirements-a">
                 <p>Some funders, journals, or publishers may require or recommend that data be deposited in specific repositories. </p> 
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-2">
-                <span>Disciplinary research data</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-2">
+        <div class="accordion" id="disciplinary-research-data">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="disciplinary-research-data-q">Disciplinary research data</span> <a class="heading-anchor" href="#disciplinary-research-data" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="disciplinary-research-data-a" aria-labelledby="disciplinary-research-data-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="disciplinary-research-data-a">
                 <p>Depositing your data in a disciplinary repository can make it easier for other researchers in your field to find and use it. It may also be common or expected practices to deposit data in certain repositories.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-3">
-                <span>DOIs and persistent identifiers</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-3">
+        <div class="accordion" id="dois-and-persistent-identifiers">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="dois-and-persistent-identifiers-q">DOIs and persistent identifiers</span> <a class="heading-anchor" href="#dois-and-persistent-identifiers" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="dois-and-persistent-identifiers-a" aria-labelledby="dois-and-persistent-identifiers-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="dois-and-persistent-identifiers-a">
                 <p>Most repositories provide datasets with a persistent identifier, such as a DOI, that makes it easier for others to cite your work. Check what type of PID the repository offers and whether it meets your needs.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-4">
-                <span>Access restrictions</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-4">
+        <div class="accordion" id="access-restrictions">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="access-restrictions-q">Access restrictions</span> <a class="heading-anchor" href="#access-restrictions" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="access-restrictions-a" aria-labelledby="access-restrictions-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="access-restrictions-a">
                 <p>Some repositories allow you to apply access restrictions to certain files or whole datasets. This means that you (or in some cases, the repository) can review and approve requests to access the data before it can be viewed or downloaded.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-5">
-                <span>Data licensing</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-5">
+        <div class="accordion" id="data-licensing">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="data-licensing-q">Data licensing</span> <a class="heading-anchor" href="#data-licensing" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="data-licensing-a" aria-labelledby="data-licensing-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="data-licensing-a">
                 <p>Different repositories will allow you to apply different types of licenses. Check to see what options are available and ensure they work for you. Common examples of licenses that can be applied to data include <a href="https://creativecommons.org/" rel="noopener" target="_blank">Creative Commons</a> Creative Commons and <a href="https://opendatacommons.org/" rel="noopener" target="_blank">Open Data Commons</a>.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-6">
-                <span>Cost</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-6">
+        <div class="accordion" id="cost">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="cost-q">Cost</span> <a class="heading-anchor" href="#cost" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="cost-a" aria-labelledby="cost-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="cost-a">
                 <p>Some repositories are free to use while others may have an associated cost. Reviewing potential repositories at the beginning of your project will allow you to budget accordingly. U of T Dataverse is available to U of T researchers at no cost. For more information, go to <a href="https://guides.library.utoronto.ca/uoftdataverse/" rel="noopener" target="_blank"><strong>U of T Dataverse in Borealis: Depositing Research Data</strong></a>.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-7">
-                <span>Retention and preservation</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-7">
+        <div class="accordion" id="retention-and-preservation">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="retention-and-preservation-q">Retention and preservation</span> <a class="heading-anchor" href="#retention-and-preservation" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="retention-and-preservation-a" aria-labelledby="retention-and-preservation-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="retention-and-preservation-a">
                 <p>Repositories may differ in how long they will keep your data and what preservation actions they perform to ensure it remains accessible and usable.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-8">
-                <span>Ability to update dataset</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-8">
+        <div class="accordion" id="ability-to-update-dataset">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="ability-to-update-dataset-q">Ability to update dataset</span> <a class="heading-anchor" href="#ability-to-update-dataset" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="ability-to-update-dataset-a" aria-labelledby="ability-to-update-dataset-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="ability-to-update-dataset-a">
                 <p>Some repositories allow you to update your dataset yourself (e.g. adding new versions, updating metadata) while others do not.</p>
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-9">
-                <span>Curation services</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-9">
+        <div class="accordion" id="curation-services">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="curation-services-q">Curation services</span> <a class="heading-anchor" href="#curation-services" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="curation-services-a" aria-labelledby="curation-services-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="curation-services-a">
                 <p>Some repositories provide added value to your data through curation to meet deposit standards. The type of curation activities will vary, but may include things like metadata creation, applying keywords, validating files, indexing data for discoverability, and more. These actions can make your data easier for others to find, understand, and reuse.</p>
             </div>
         </div>
@@ -115,16 +115,16 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Resources</b></h3>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
 
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li><a href="https://library.utoronto.ca/use/service/rdm" rel="noopener" target="_blank">Selecting a data repository</a></li>
         <li><a href="https://borealisdata.ca/dataverse/toronto" rel="noopener" target="_blank">U of T Dataverse</a> in Borealis, the institutional data repository</li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://zenodo.org/record/4001009" rel="noopener" target="_blank">Primer - FRDR </a> (Digital Research Alliance of Canada)</li>
         <li><a href="https://zenodo.org/record/4000995" rel="noopener" target="_blank">Brief Guide to FRDR</a> (Digital Research Alliance of Canada)</li>

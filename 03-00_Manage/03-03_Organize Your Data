@@ -9,12 +9,12 @@
 
     
     <div class="accordion-container">
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-1">
-                <span>File folder structure</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-1">
+        <div class="accordion" id="file-folder-structure">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="file-folder-structure-q">File folder structure</span> <a class="heading-anchor" href="#file-folder-structure" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="file-folder-structure-a" aria-labelledby="file-folder-structure-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="file-folder-structure-a">
                 <p>A good folder structure will allow you to keep your files organized and easy to find.</p>
                 <ul>
                     <li><strong>Think about the organizing principles that make sense for your data.</strong> Consider how you or your research group will find, access and use your files. For example, your data can be organized by project, content, location, date, or something else.</li>
@@ -25,12 +25,12 @@
             </div>
         </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-2">
-                <span>File naming</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-2">
+        <div class="accordion" id="file-naming">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="file-naming-q">File naming</span> <a class="heading-anchor" href="#file-naming" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="file-naming-a" aria-labelledby="file-naming-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="file-naming-a">
                 <p>How you name your files impacts how you are able to find and work with them. Develop and document a file naming system at the beginning of your project and use it consistently.</p>
                 <p>Note: if you're working with sensitive data, do not include sensitive information in your file names (e.g., a person's name).</p>
                 
@@ -58,12 +58,12 @@
             </div>
             </div>
 
-        <div class="accordion">
-            <button class="accordion-header" aria-expanded="false" aria-controls="content-3">
-                <span>Version control</span>
-                <span class="accordion-icon"></span>
-            </button>
-            <div class="accordion-content" id="content-3">
+        <div class="accordion" id="version-control">
+            <div class="accordion-heading">
+                <span class="accordion-title"><span id="version-control-q">Version control</span> <a class="heading-anchor" href="#version-control" aria-label="Link to this section">#</a></span>
+                <button class="accordion-header" type="button" aria-expanded="false" aria-controls="version-control-a" aria-labelledby="version-control-q"><span class="accordion-icon" aria-hidden="true"></span></button>
+            </div>
+            <div class="accordion-content" id="version-control-a">
                 <p>Version control is the practice of managing and retaining different iterations or revisions of files over time. It helps ensure you are working with the correct version of a file and supports collaborative work. Creating a new version of a data file after a major update can help distinguish backup points and identify errors between versions. It can also help you keep a record of changes to your files over time, go back and check your work, and retrieve data in case of data loss.</p>
                 <p>Version control may be managed manually or through version control software.</p>
                 <ul>
@@ -77,9 +77,9 @@
 
     <hr class="hr-custom hr-pt-20" />
     
-    <h3><b>Resources</b></h3>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
     
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li>Understanding and implementing folder structures</li>
@@ -87,7 +87,7 @@
         <li>Understanding and implementing version control</li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://zenodo.org/records/4004957#.YpYlgHbMJGM" rel="noopener" target="_blank">Brief Guide - Create an Effective Data Management Plan</a> (Digital Research Alliance of Canada)</li>
         <li><a href="https://zenodo.org/records/4495482" rel="noopener" target="_blank">Brief Guide - Data Management Plan</a> (Digital Research Alliance of Canada)</li>

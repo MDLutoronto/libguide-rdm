@@ -16,7 +16,7 @@
      
     </ul>
 
-    <h4><b>Considerations for sharing data</b></h4>
+    <h4 id="considerations-for-sharing-data"><b>Considerations for sharing data</b> <a class="heading-anchor" href="#considerations-for-sharing-data" aria-label="Link to this section">#</a></h4>
     <p>It is important to consider whether you want to share your data at the beginning of a project and document this in your DMP, any partnership or collaboration agreements, and, if applicable, in your Research Ethics Board (REB) protocol. Before you share your data, consider:</p>
     <b>Do you have the right to share the data?</b>
     <ul>
@@ -42,16 +42,16 @@
 
     <hr class="hr-custom hr-pt-20" />
 
-    <h3><b>Resources</b></h3>
+    <h3 id="resources"><b>Resources</b> <a class="heading-anchor" href="#resources" aria-label="Link to this section">#</a></h3>
 
-    <h4><b>Library services</b></h4>
+    <h4 id="library-services"><b>Library services</b> <a class="heading-anchor" href="#library-services" aria-label="Link to this section">#</a></h4>
     <p>The library provides support for:</p>
     <ul>
         <li>Navigating decisions about data sharing</li>
         <li><a href="https://borealisdata.ca/dataverse/toronto" rel="noopener" target="_blank"></a>U of T Dataverse</a> in Borealis, the institutional data repository</li>
     </ul>
             
-    <h4><b>External resources</b></h4>
+    <h4 id="external-resources"><b>External resources</b> <a class="heading-anchor" href="#external-resources" aria-label="Link to this section">#</a></h4>
     <ul>
         <li><a href="https://scds.github.io/intro-rdm/sharing.html#workshop-slides" rel="noopener" target="_blank">Essentials of Open Data Sharing </a> (McMaster University)</li>
         <li><a href="https://www.go-fair.org/fair-principles/" rel="noopener" target="_blank">FAIR Principles</a> (GO FAIR)</li>

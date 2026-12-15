@@ -6,17 +6,17 @@
 
  <div class="grid-container">
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/funder-and-publisher-requirements">
-        <h5>Funder and publisher data requirements</h5>
+        <h3>Funder and publisher data requirements</h3>
         <p class="card-description">Learn about specific data requirements from funding agencies and academic publishers to help ensure compliance with their policies.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/dmp">
-        <h5>Data management plans</h5>
+        <h3>Data management plans</h3>
         <p class="card-description">Create comprehensive data management plans that outline how you will handle, store, and share your research data throughout your project.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/procedures-and-protocols">
-        <h5>Procedures and protocols</h5>
+        <h3>Procedures and protocols</h3>
         <p class="card-description">Establish clear procedures and protocols for data collection, processing, and analysis to ensure consistency and reliability in your research.</p>
     </a>
     </div>

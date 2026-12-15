@@ -9,21 +9,21 @@
 <div class="grid-container">
 <div class="primary-grid-card">
     <img src="https://d1qywhc7l90rsa.cloudfront.net/accounts/166980/images/edit_note_60dp_A7C4E5_FILL0_wght400_GRAD0_opsz48.png" alt="" class="primary-card-image">
-    <h2><b>Plan</b></h2>
+    <h3><b>Plan</b></h3>
 
     <p class="primary-card-description">Guidance and tools for writing comprehensive data management plans (DMPs)</p>
     <a class="primary-button primary-card-button" href="https://guides.library.utoronto.ca/rdm/plan" target="_blank">Learn about DMPs</a></div>
 
 <div class="primary-grid-card">
     <img src="https://d1qywhc7l90rsa.cloudfront.net/accounts/166980/images/folder_managed_60dp_A7C4E5_FILL0_wght400_GRAD0_opsz48.png" alt="" class="primary-card-image">
-    <h2><b>Manage</b></h2>
+    <h3><b>Manage</b></h3>
 
     <p class="primary-card-description">Best practices for working with your data throughout the lifecycle of your project</p>
     <a class="primary-button primary-card-button" href="https://guides.library.utoronto.ca/rdm/manage" target="_blank">Work with data</a></div>
 
 <div class="primary-grid-card">
     <img src="https://d1qywhc7l90rsa.cloudfront.net/accounts/166980/images/find_in_page_60dp_A7C4E5_FILL0_wght400_GRAD0_opsz48.png" alt="" class="primary-card-image">
-    <h2><b>Deposit and Share</b></h2>
+    <h3><b>Deposit and Share</b></h3>
 
     <p class="primary-card-description">Guidelines and respositories for depositing, sharing and publishing your research data.</p>
     <a class="primary-button primary-card-button" href="https://guides.library.utoronto.ca/rdm/deposit-share" target="_blank">Deposit and share data</a></div>
@@ -36,7 +36,7 @@
 <p>Additional support are available outside of the library to support research data management and your project.</p></p>
 
 <div class="resource-item">
-<h5>Digital Research Infrastructure Portal</h5>
+<h4>Digital Research Infrastructure Portal</h4>
 
 <p class="resource-description">The Digital Research Infrastructure (DRI) Portal from the Centre for Research and Innovation Support (CRIS) provides access to resources related to data management planning, research data storage, and sharing.</p>
 <a class="tertiary-button" href="https://cris.utoronto.ca/dri_portal/home/" target="_blank">Visit the DRI Portal </a></div>

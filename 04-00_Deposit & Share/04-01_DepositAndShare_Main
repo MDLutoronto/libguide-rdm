@@ -5,22 +5,22 @@
 
  <div class="grid-container">
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/retention-and-preservation">
-        <h5>Retention and preservation</h5>
+        <h3>Retention and preservation</h3>
         <p class="card-description">Consider what you will do with your data once your research project is complete.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/data-sharing">
-        <h5>Data sharing</h5>
+        <h3>Data sharing</h3>
         <p class="card-description">Understand when and how to share your research data with others.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/data-repositories">
-        <h5>Data repositories</h5>
+        <h3>Data repositories</h3>
         <p class="card-description">Learn what to evaluate when choosing a data repository.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/prepare-for-deposit">
-        <h5>Prepare for deposit</h5>
+        <h3>Prepare for deposit</h3>
         <p class="card-description">Prepare your research data for a data deposit with a data package.</p>
     </a>
     </div>

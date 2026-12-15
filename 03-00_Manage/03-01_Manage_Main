@@ -6,17 +6,17 @@
 
  <div class="grid-container">
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/access-data-and-tools">
-        <h5>Access data and tools</h5>
+        <h3>Access data and tools</h3>
         <p class="card-description">Learn about project planning: what data you will use, how you will analyze it, and which tools will work best for your needs.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/organize-data">
-        <h5>Organize your data</h5>
+        <h3>Organize your data</h3>
         <p class="card-description">Implement a system to organize and management your research data throughout the course of your project.</p>
     </a>
 
     <a class="grid-card-button" href="https://guides.library.utoronto.ca/rdm/data-documentation">
-        <h5>Data documentation</h5>
+        <h3>Data documentation</h3>
         <p class="card-description">Create clear records and metadata that describe your data sources, what it contains, and how it was processed to ensure reproducibility and understanding for future reference.</p>
     </a>
     </div>
